@@ -1,0 +1,42 @@
+Start of file
+12
+-3
+16
+0
+Zero
+38
+-6
+-6
+39
+19
+Hello, world!
+-12
+14
+-12
+-12
+0
+These words are rejectable tokens
+6
+-48
+-43
+-123
+123
+-14
+-25
+8
+-23
+0
+67
+Sixty-Seven
+-35
+37
+-6
+-36
+9999
+-14
+-29
+9
+-15
+-7
+91
+0

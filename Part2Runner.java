@@ -1,4 +1,4 @@
-public class PartIIRunner {
+public class Part2Runner {
 
     public static void main(String[] args) {
         ArrayQueue queue = new ArrayQueue();
@@ -20,5 +20,7 @@ public class PartIIRunner {
         queue.enqueue(4);
         queue.dequeue();
         queue.dequeue();
+
+        System.out.println(queue.toString());
     }
 }
