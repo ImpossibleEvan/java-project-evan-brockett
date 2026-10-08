@@ -28,15 +28,5 @@ These words are rejectable tokens
 0
 67
 Sixty-Seven
--35
-37
--6
--36
 9999
--14
--29
-9
--15
--7
-91
 0
